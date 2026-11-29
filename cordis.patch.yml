@@ -1,0 +1,3 @@
+- insert:
+    - id: oled-theme
+      name: '@local/dsh-oled-theme'

@@ -1,0 +1,39 @@
+/* Only semantic surface tokens change: syntax, focus, selection, status,
+   diff colours, text hierarchy, and light mode retain the stock palette. */
+body[data-ds-dark-theme] {
+  color-scheme: dark;
+  background-color: #000;
+  --dsw-alias-bg-base: #000 !important;
+  --dsw-alias-bg-layer-1: #000 !important;
+  --dsw-alias-bg-layer-2: #0c0c0c !important;
+  --dsw-alias-bg-layer-3: #161616 !important;
+  --dsw-alias-bg-module-platform: #111 !important;
+  --dsw-alias-bg-overlay: #0c0c0c !important;
+  --dsw-alias-bg-skeleton: #161616 !important;
+  --dsw-specific-sidebar-fill: #000 !important;
+  --dsw-specific-input-major: #0c0c0c !important;
+  --dsw-specific-login-input: #0c0c0c !important;
+  --dsw-menu-surface-fill: #101010 !important;
+  --dsw-specific-menu: #101010 !important;
+  --dsw-menu-backdrop-filter: none !important;
+  --dsw-alias-menu-group-header-fill: #101010 !important;
+  --dsw-alias-settings-card-fill: #0c0c0c !important;
+  --dsw-alias-onboarding-card-fill: #0c0c0c !important;
+  --dsw-alias-onboarding-secondary-fill: #161616 !important;
+  --dsw-alias-button-elevated-fill: #181818 !important;
+  --dsw-alias-button-floating-fill: #181818 !important;
+  --dsw-alias-button-tool-bar-fill: #111 !important;
+  --dsw-alias-interactive-bg-hover: #181818 !important;
+  --dsw-alias-interactive-bg-hover-solid: #181818 !important;
+  --dsw-alias-interactive-bg-active: #242424 !important;
+  --dsw-alias-toast-bg: #181818 !important;
+  --dsw-alias-tooltip-bg: #242424 !important;
+  --dsw-alias-tooltip-key-bg: #333 !important;
+  --dsw-alias-turn-trigger-bg: #101010 !important;
+  --dsw-alias-turn-trigger-bg-hover: #1c1c1c !important;
+  --dsw-alias-border-l1: #1a1a1a !important;
+  --dsw-alias-border-l2: #262626 !important;
+  --dsw-alias-border-l2-darkmode-thin: #262626 !important;
+  --dsw-alias-border-l3: #333 !important;
+  --dsw-alias-border-l4: #444 !important;
+}

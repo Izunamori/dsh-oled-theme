@@ -1,0 +1,24 @@
+{
+  "name": "@local/dsh-oled-theme",
+  "version": "1.0.0",
+  "description": "OLED black palette for DeepSeek Harness. Pure black canvas, neutral elevated surfaces, original semantic accents. Dark mode only.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": ["index.js", "client.js", "oled.css", "cordis.patch.yml", "README.md"],
+  "engines": { "dsh": "0.2.2-rc.1" },
+  "scripts": { "build": "node build.mjs", "test": "node --test test.mjs" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "inject": ["@deepseek-ai/dsh-client-ui-theme"],
+      "platform": "web"
+    }
+  }
+}
