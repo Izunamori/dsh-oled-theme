@@ -9,6 +9,10 @@
 - Светлая палитра не изменяется: OLED применяется только к тёмной теме
   (включая System при тёмной ОС).
 
+## Превью
+
+![OLED Black в интерфейсе DeepSeek Harness](https://i.ibb.co/twYKj988/image.png)
+
 ## Требования
 
 - DeepSeek Harness `0.2.2-rc.1` (проверено на профиле `web`; в `package.json` указано
